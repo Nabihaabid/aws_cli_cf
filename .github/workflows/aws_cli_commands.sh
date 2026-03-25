@@ -1,0 +1,1 @@
+aws cloudformation deploy --region "us-east-1" --stack-name "vpc-stack" --template-file vpc-stack.yml
